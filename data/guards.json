@@ -1,0 +1,361 @@
+[
+  {
+    "name": "SafetyFirst Bhilwara – Head Office",
+    "address": "SafetyFirst Head Office, Gandhi Nagar, Bhilwara, Rajasthan",
+    "notes": "Central operations, administration and training centre",
+    "lat": 25.3463,
+    "lng": 74.6361
+  },
+  {
+    "name": "SafetyFirst Bhilwara – Residential Security Unit",
+    "address": "Shastri Nagar, Bhilwara, Rajasthan",
+    "notes": "24/7 guards for apartments, villas and gated colonies",
+    "lat": 25.3463,
+    "lng": 74.6361
+  },
+  {
+    "name": "SafetyFirst Bhilwara – Industrial Security Division",
+    "address": "RIICO Industrial Area, Bhilwara, Rajasthan",
+    "notes": "Factory, warehouse and yard protection",
+    "lat": 25.3463,
+    "lng": 74.6361
+  },
+  {
+    "name": "SafetyFirst Bhilwara – Event Security Cell",
+    "address": "Circuit House Road, Bhilwara, Rajasthan",
+    "notes": "Crowd management and VIP event coverage",
+    "lat": 25.3463,
+    "lng": 74.6361
+  },
+  {
+    "name": "SafetyFirst Bhilwara – Patrol Response Team",
+    "address": "Near Collectorate, Bhilwara, Rajasthan",
+    "notes": "Rapid response night patrols for clients in city limits",
+    "lat": 25.3463,
+    "lng": 74.6361
+  },
+
+  {
+    "name": "SafetyFirst Jaipur – Residential Security",
+    "address": "Vaishali Nagar, Jaipur, Rajasthan",
+    "notes": "Society gates, tower lobbies and CCTV monitoring",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  {
+    "name": "SafetyFirst Jaipur – Corporate Security Unit",
+    "address": "MI Road, Jaipur, Rajasthan",
+    "notes": "IT offices, corporate houses and commercial complexes",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  {
+    "name": "SafetyFirst Jaipur – Mall & Retail Guards",
+    "address": "Tonk Road, Jaipur, Rajasthan",
+    "notes": "Shopping malls, showrooms and high-footfall stores",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  {
+    "name": "SafetyFirst Jaipur – Hospital Security Wing",
+    "address": "Near SMS Hospital, Jaipur, Rajasthan",
+    "notes": "Patient visitor management, entry control and parking",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+  {
+    "name": "SafetyFirst Jaipur – VIP Protection Team",
+    "address": "Civil Lines, Jaipur, Rajasthan",
+    "notes": "Close protection officers for VIPs and corporate executives",
+    "lat": 26.9124,
+    "lng": 75.7873
+  },
+
+  {
+    "name": "SafetyFirst Kota – Coaching Institute Security",
+    "address": "Vigyan Nagar, Kota, Rajasthan",
+    "notes": "Campus, hostel and coaching-centre security",
+    "lat": 25.2138,
+    "lng": 75.8648
+  },
+  {
+    "name": "SafetyFirst Kota – Industrial Belt Unit",
+    "address": "Kota Industrial Area, Rajasthan",
+    "notes": "Plant entry/exit management and night guards",
+    "lat": 25.2138,
+    "lng": 75.8648
+  },
+  {
+    "name": "SafetyFirst Kota – Residential Guards Team",
+    "address": "Talwandi, Kota, Rajasthan",
+    "notes": "Apartments and gated community posts",
+    "lat": 25.2138,
+    "lng": 75.8648
+  },
+  {
+    "name": "SafetyFirst Kota – Bank & ATM Security",
+    "address": "Gumanpura, Kota, Rajasthan",
+    "notes": "Banks, ATMs and cash-handling areas",
+    "lat": 25.2138,
+    "lng": 75.8648
+  },
+  {
+    "name": "SafetyFirst Kota – Event Coverage Squad",
+    "address": "Chambal Garden Area, Kota, Rajasthan",
+    "notes": "Short-term deployment for fairs and functions",
+    "lat": 25.2138,
+    "lng": 75.8648
+  },
+
+  {
+    "name": "SafetyFirst Udaipur – Hotel & Resort Security",
+    "address": "Fateh Sagar Lake Road, Udaipur, Rajasthan",
+    "notes": "Tourist hotels, lake-view resorts and spas",
+    "lat": 24.5854,
+    "lng": 73.7125
+  },
+  {
+    "name": "SafetyFirst Udaipur – Wedding & Destination Events",
+    "address": "Rani Road, Udaipur, Rajasthan",
+    "notes": "Destination wedding protection and valet area control",
+    "lat": 24.5854,
+    "lng": 73.7125
+  },
+  {
+    "name": "SafetyFirst Udaipur – Residential & Villa Guards",
+    "address": "Hiran Magri, Udaipur, Rajasthan",
+    "notes": "Luxury villas and residential colonies",
+    "lat": 24.5854,
+    "lng": 73.7125
+  },
+  {
+    "name": "SafetyFirst Udaipur – Heritage Property Unit",
+    "address": "Old City, Udaipur, Rajasthan",
+    "notes": "Palaces, museums and heritage stays",
+    "lat": 24.5854,
+    "lng": 73.7125
+  },
+  {
+    "name": "SafetyFirst Udaipur – Logistics Yard Security",
+    "address": "Transport Nagar, Udaipur, Rajasthan",
+    "notes": "Truck yards and loading bays",
+    "lat": 24.5854,
+    "lng": 73.7125
+  },
+
+  {
+    "name": "SafetyFirst Jodhpur – Old City Patrol Unit",
+    "address": "Clock Tower Area, Jodhpur, Rajasthan",
+    "notes": "Patrolling crowded markets and lanes",
+    "lat": 26.2389,
+    "lng": 73.0243
+  },
+  {
+    "name": "SafetyFirst Jodhpur – Defence Housing Security",
+    "address": "Ratanada, Jodhpur, Rajasthan",
+    "notes": "Cantt-adjacent residences and bungalows",
+    "lat": 26.2389,
+    "lng": 73.0243
+  },
+  {
+    "name": "SafetyFirst Jodhpur – Industrial Zone Guards",
+    "address": "Basni Industrial Area, Jodhpur, Rajasthan",
+    "notes": "Factories and godowns",
+    "lat": 26.2389,
+    "lng": 73.0243
+  },
+  {
+    "name": "SafetyFirst Jodhpur – Solar Plant Security",
+    "address": "Phalodi Road, Jodhpur, Rajasthan",
+    "notes": "Renewable energy sites and yards",
+    "lat": 26.2389,
+    "lng": 73.0243
+  },
+  {
+    "name": "SafetyFirst Jodhpur – Retail & Showroom Team",
+    "address": "Sardarpura, Jodhpur, Rajasthan",
+    "notes": "High-value retail outlets and showrooms",
+    "lat": 26.2389,
+    "lng": 73.0243
+  },
+
+  {
+    "name": "SafetyFirst Delhi – Corporate Tower Security",
+    "address": "Connaught Place, New Delhi",
+    "notes": "Multi-storey offices and business parks",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "name": "SafetyFirst Delhi – Embassy & Diplomatic Wing",
+    "address": "Chanakyapuri, New Delhi",
+    "notes": "High-sensitivity premises with strict access control",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "name": "SafetyFirst Delhi – Metro Station Guards",
+    "address": "Rajiv Chowk Metro, New Delhi",
+    "notes": "Passenger guidance and platform safety",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "name": "SafetyFirst Delhi – Residential Community Unit",
+    "address": "Dwarka Sector 12, New Delhi",
+    "notes": "Gated societies and RWAs",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  {
+    "name": "SafetyFirst Delhi – Mall & Cinema Security",
+    "address": "Saket District Centre, New Delhi",
+    "notes": "Cineplex, mall and food-court zones",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+
+  {
+    "name": "SafetyFirst Mumbai – Corporate & IT Parks",
+    "address": "BKC, Bandra Kurla Complex, Mumbai",
+    "notes": "Grade-A corporate parks and IT hubs",
+    "lat": 19.0760,
+    "lng": 72.8777
+  },
+  {
+    "name": "SafetyFirst Mumbai – High-Rise Residential Unit",
+    "address": "Powai, Mumbai",
+    "notes": "Residential towers, parking and clubhouses",
+    "lat": 19.0760,
+    "lng": 72.8777
+  },
+  {
+    "name": "SafetyFirst Mumbai – Port & Logistics Security",
+    "address": "Nhava Sheva Route, Navi Mumbai",
+    "notes": "Logistics hubs, CFS yards and docks",
+    "lat": 19.0760,
+    "lng": 72.8777
+  },
+  {
+    "name": "SafetyFirst Mumbai – Retail & Jewellery Zone Guards",
+    "address": "Zaveri Bazaar, South Mumbai",
+    "notes": "High-value jewellery and bullion markets",
+    "lat": 19.0760,
+    "lng": 72.8777
+  },
+  {
+    "name": "SafetyFirst Mumbai – Film & Media Protection Team",
+    "address": "Andheri West, Mumbai",
+    "notes": "Studios, shoots and production houses",
+    "lat": 19.0760,
+    "lng": 72.8777
+  },
+
+  {
+    "name": "SafetyFirst Bengaluru – Tech Park Security",
+    "address": "Electronic City Phase 1, Bengaluru",
+    "notes": "IT campuses and data-center compounds",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "name": "SafetyFirst Bengaluru – Startup Hub Unit",
+    "address": "Koramangala, Bengaluru",
+    "notes": "Co-working spaces and startup offices",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "name": "SafetyFirst Bengaluru – Gated Community Guards",
+    "address": "Whitefield, Bengaluru",
+    "notes": "Large townships and villa communities",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "name": "SafetyFirst Bengaluru – Industrial Security Wing",
+    "address": "Peenya Industrial Area, Bengaluru",
+    "notes": "Manufacturing units and warehouses",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "name": "SafetyFirst Bengaluru – Retail & Mall Protection",
+    "address": "MG Road, Bengaluru",
+    "notes": "High-street retail and malls",
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+
+  {
+    "name": "SafetyFirst Hyderabad – IT Corridor Security",
+    "address": "Hitech City, Hyderabad",
+    "notes": "Tech parks, SEZ and IT campuses",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+  {
+    "name": "SafetyFirst Hyderabad – Residential & Gated Societies",
+    "address": "Gachibowli, Hyderabad",
+    "notes": "Premium apartments and townships",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+  {
+    "name": "SafetyFirst Hyderabad – Pharma & Warehouse Unit",
+    "address": "Jeedimetla Industrial Area, Hyderabad",
+    "notes": "Pharma depots and cold storage units",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+  {
+    "name": "SafetyFirst Hyderabad – Old City Market Guards",
+    "address": "Charminar Area, Hyderabad",
+    "notes": "Busy markets and jewellery streets",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+  {
+    "name": "SafetyFirst Hyderabad – Convention & Expo Security",
+    "address": "Hitex Exhibition Centre, Hyderabad",
+    "notes": "Expos, trade shows and large gatherings",
+    "lat": 17.3850,
+    "lng": 78.4867
+  },
+
+  {
+    "name": "SafetyFirst Chennai – Seaport & Logistics Security",
+    "address": "Chennai Port Trust Area, Chennai",
+    "notes": "Container yards and cargo terminals",
+    "lat": 13.0827,
+    "lng": 80.2707
+  },
+  {
+    "name": "SafetyFirst Chennai – Healthcare & Hospital Guards",
+    "address": "OMR, Sholinganallur, Chennai",
+    "notes": "Hospitals, clinics and diagnostic centres",
+    "lat": 13.0827,
+    "lng": 80.2707
+  },
+  {
+    "name": "SafetyFirst Chennai – Residential Coastline Unit",
+    "address": "Besant Nagar, Chennai",
+    "notes": "Beachfront residences and apartments",
+    "lat": 13.0827,
+    "lng": 80.2707
+  },
+  {
+    "name": "SafetyFirst Chennai – IT Park Security",
+    "address": "Tidel Park, Taramani, Chennai",
+    "notes": "IT/ITES office parks and data centres",
+    "lat": 13.0827,
+    "lng": 80.2707
+  },
+  {
+    "name": "SafetyFirst Chennai – Retail & Mall Guards",
+    "address": "Phoenix Marketcity, Velachery, Chennai",
+    "notes": "Mall entrances, parking and back-of-house areas",
+    "lat": 13.0827,
+    "lng": 80.2707
+  }
+]

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Places</title>
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""
+    />
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ---------------- NAVBAR ---------------- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111;
+            padding: 12px 20px;
+        }
+
+        .navbar .logo {
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .navbar ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar ul li a {
+            color: #ddd;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 6px 10px;
+            border-radius: 4px;
+        }
+
+        .navbar ul li a:hover,
+        .navbar ul li a.active {
+            background: #007bff;
+            color: #fff;
+        }
+
+        /* --------------- MAIN CONTAINER ---------------- */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px 0 40px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 1.1fr 1.2fr;
+            gap: 20px;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 10px;
+            font-size: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+
+        .search-box button {
+            padding: 10px 18px;
+            font-size: 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .search-box button:hover {
+            background: #0056b3;
+        }
+
+        .list {
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 14px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            cursor: pointer;
+            transition: background 0.2s, box-shadow 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+        }
+
+        .card h3 {
+            margin: 0 0 6px;
+            color: #222;
+            font-size: 17px;
+        }
+
+        .card p {
+            margin: 3px 0;
+            color: #555;
+            font-size: 14px;
+        }
+
+        .card.active {
+            border-color: #007bff;
+            background: #e9f3ff;
+            box-shadow: 0 2px 8px rgba(0, 123, 255, 0.25);
+        }
+
+        .no-results {
+            text-align: center;
+            color: #777;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+
+        #map {
+            height: 75vh;
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        @media (max-width: 800px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            #map {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ---------------- NAVBAR ---------------- -->
+<nav class="navbar">
+    <a href="/" class="logo">SafetyFirst</a>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/service/">Services</a></li>
+        <li><a href="/guard/">Guards</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/tools/" class="active">Places</a></li>
+    </ul>
+</nav>
+
+<!-- -------------- PAGE CONTENT -------------- -->
+<div class="container">
+    <h1>Search Places (with Map)</h1>
+
+    <form method="GET" class="search-box">
+        <input type="text" name="q" placeholder="Search by name, address, notes..." value="{{ query }}">
+        <button type="submit">Search</button>
+    </form>
+
+    <div class="layout">
+        <div class="list">
+            {% if results %}
+                {% for item in results %}
+                    <div class="card"
+                         data-index="{{ forloop.counter0 }}">
+                        <h3>{{ item.name }}</h3>
+
+                        {% if item.address %}
+                            <p><strong>Address:</strong> {{ item.address }}</p>
+                        {% endif %}
+
+                        {% if item.notes %}
+                            <p><strong>Notes:</strong> {{ item.notes }}</p>
+                        {% endif %}
+
+                        {% if item.lat and item.lng %}
+                            <p><strong>Location:</strong> ({{ item.lat }}, {{ item.lng }})</p>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            {% else %}
+                <div class="no-results">No results found.</div>
+            {% endif %}
+        </div>
+
+        <div id="map"></div>
+    </div>
+</div>
+
+<!-- SAFE JSON -->
+{{ results|json_script:"places-data" }}
+
+<!-- Leaflet JS -->
+<script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin="">
+</script>
+
+<script>
+    const places = JSON.parse(
+        document.getElementById('places-data').textContent
+    );
+
+    let defaultLat = 26.9;
+    let defaultLng = 75.8;
+    let zoomLevel = 6;
+
+    if (places.length > 0 && places[0].lat && places[0].lng) {
+        defaultLat = places[0].lat;
+        defaultLng = places[0].lng;
+        zoomLevel = 12;
+    }
+
+    const map = L.map('map').setView([defaultLat, defaultLng], zoomLevel);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    const markers = [];
+
+    // helper: highlight + scroll card
+    function focusOnCard(index, fromMarker = false) {
+        const card = document.querySelector(`.card[data-index="${index}"]`);
+        if (!card) return;
+
+        // remove previous active
+        document.querySelectorAll('.card.active').forEach(c => c.classList.remove('active'));
+        card.classList.add('active');
+
+        // scroll list to card
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+        // if click came from list, move & open marker popup
+        if (!fromMarker) {
+            const place = places[index];
+            if (place.lat && place.lng) {
+                map.setView([place.lat, place.lng], 14);
+                const marker = markers[index];
+                if (marker) {
+                    marker.openPopup();
+                }
+            }
+        }
+    }
+
+    // create markers + bind popup + click behavior
+    places.forEach((place, index) => {
+        if (place.lat && place.lng) {
+            const marker = L.marker([place.lat, place.lng]).addTo(map);
+            marker._index = index;
+
+            let popupHtml = `<strong>${place.name || ''}</strong><br>`;
+            if (place.address) popupHtml += `${place.address}<br>`;
+            if (place.notes) popupHtml += `<em>${place.notes}</em>`;
+
+            marker.bindPopup(popupHtml);
+
+            marker.on('click', () => {
+                focusOnCard(marker._index, true);
+            });
+
+            markers[index] = marker;
+        } else {
+            markers[index] = null;
+        }
+    });
+
+    // list card click → center map & open popup
+    document.querySelectorAll('.card[data-index]').forEach(card => {
+        card.addEventListener('click', () => {
+            const index = parseInt(card.getAttribute('data-index'));
+            focusOnCard(index, false);
+        });
+    });
+</script>
+
+</body>
+</html>
